@@ -9,6 +9,5 @@
  * 코틀린의 자료형은 모두 참조형이다.(자바는 기본형과 참조형이 섞여있다)
  - 스마트 캐스트
   . Number 형을 사용하면 숫자에 따라 int, float, long 형으로 변환 가능하다
-  . 코틀린 최상위 기본 클래스인 Any 형은 어떤 자료형이라도 될 수 있는 특수한 자료형이다.
+  . 코틀린 최상위 기본 클래스인 Any 형은 어떤 자료형이라도 될 수 있는 특수한 자료형이다.https://github.com/qhftkf1/2020_kotlin_study/blob/master/KotlinProgramming/src/chap02/section3/AnyArgTest.kt[Any]
   
-https://github.com/qhftkf1/2020_kotlin_study/blob/master/KotlinProgramming/src/chap02/section3/AnyArgTest.kt[Any]
